@@ -160,8 +160,8 @@ export const createImageGeneration = action({
 
     const model =
       referenceImages.length > 0
-        ? "fal-ai/nano-banana/edit"
-        : "fal-ai/nano-banana";
+        ? "fal-ai/nano-banana-pro/edit"
+        : "fal-ai/nano-banana-pro";
 
     // Insert generation into database
     const generationId = await ctx.runMutation(
