@@ -12,7 +12,7 @@
   "dependencies": {
     "@ai-sdk/openai": "^2.0.59",
     "@ai-sdk/react": "^2.0.86",
-    "@clerk/nextjs": "^6.34.1",
+    "@clerk/nextjs": "^6.36.2",
     "@fal-ai/client": "^1.7.2",
     "@fal-ai/server-proxy": "^1.1.1",
     "@mantine/core": "^8.3.6",
@@ -22,13 +22,13 @@
     "convex": "^1.28.0",
     "date-fns": "^4.1.0",
     "lucide-react": "^0.552.0",
-    "next": "16.0.1",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "tailwind-merge": "^3.3.1",
-    "tailwind-preset-mantine": "^3.0.2",
+    "next": "16.0.8",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "tailwind-merge": "^3.4.0",
+    "tailwind-preset-mantine": "^3.0.3",
     "zod": "^4.1.12",
-    "zustand": "^5.0.8"
+    "zustand": "^5.0.9"
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.0",
